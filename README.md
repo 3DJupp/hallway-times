@@ -2,6 +2,8 @@
 
 A newspaper your house writes about itself, made for a 31.5 inch six-colour e-paper panel (E Ink Spectra 6, 2560 × 1440, hung in portrait). Home Assistant collects the news, and the panel prints one front page every morning.
 
+**[See the mockups](https://3djupp.github.io/hallway-times/)**
+
 **Status: concept.** This repository holds a small website with two mock front pages. All data on them is made up. There is no firmware or Home Assistant app yet.
 
 <p>
