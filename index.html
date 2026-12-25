@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Hallway Times</title>
+<meta name="claude:search" content="Concept page for a smart home newspaper on a 31.5 inch six-colour e-paper panel. Shows two mock front pages, a daily and a Sunday edition, hanging framed on a hallway wall drawn to scale, and explains in short how Home Assistant would print one page a day. E-ink dashboard, wall display mockup.">
+<meta name="description" content="A smart home newspaper on a 31.5 inch six-colour e-paper panel. Concept with two mock front pages.">
+<style>
+@font-face{font-family:Masthead;src:url(fonts/masthead.woff2)}
+@font-face{font-family:Headline;font-weight:900;src:url(fonts/headline.woff2)}
+@font-face{font-family:Text;font-weight:400;src:url(fonts/text.woff2)}
+@font-face{font-family:Text;font-weight:700;src:url(fonts/text-bold.woff2)}
+:root{color-scheme:light dark;--wall:light-dark(#2157ba,#16356f);--bg:light-dark(#fff,#14171a);--ink:light-dark(#14171a,#f1f1ee);--red:light-dark(#b21318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Text,Georgia,serif;overflow-x:clip}
+header{background:var(--wall);color:#fff}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,56px);align-items:end}
+.say{align-self:center;padding-block:36px}
+h1{font:400 clamp(40px,5.4vw,68px)/1.05 Masthead,Georgia,serif;margin:0 0 18px}
+h2{font:900 clamp(30px,4vw,44px)/1.08 Headline,Georgia,serif;margin:0 0 10px}
+h3{font:900 23px/1.2 Headline,Georgia,serif;margin:0 0 6px}
+p{margin:0 0 12px;max-width:62ch}
+header{overflow-x:clip}header svg{display:block;width:100%;height:auto;overflow:visible}
+section{padding-block:clamp(36px,5vw,68px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,4vw,56px);margin-top:28px}
+figure{margin:0}figure a{display:block;border:clamp(8px,1.3vw,16px) solid #8a5a33;box-shadow:0 14px 30px #0005}
+figure img{display:block;width:100%;height:auto}figcaption{margin-top:16px}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.how{background:#efde44;color:#14171a}
+ol{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+li{border-top:5px solid;padding-top:14px}
+footer{padding-block:28px 40px;font-size:15px}
+@media(max-width:640px){header .in{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-block:30px 8px}ol,.two{grid-template-columns:minmax(0,1fr)}.two{gap:40px}}
+</style></head><body>
+<header><div class="in"><div class="say"><h1>The Hallway Times</h1>
+<p>A newspaper your house writes about itself. Home Assistant collects the news, and a 31.5 inch six-colour e-paper panel prints one front page every morning.</p>
+<p>This is a concept with demo data. The hallway is drawn to scale.</p></div>
+<svg viewBox="0 0 260 225" role="img" aria-label="Hallway with a door, a coat rack, a bench and the framed newspaper on the wall, drawn to scale">
+<path d="M-900 205H1200V226H-900Z" fill="#8a5a33"/><path d="M-900 204H1200V206H-900Z" fill="#fff"/><path d="M-900 196H1200V204H-900Z" fill="#e8e8e4"/>
+<!-- 1 unit = 1 cm. Door 86 x 198, frame 45 x 75, active panel area 39.2 x 69.6 -->
+<path d="M8 1H106V205H8Z" fill="#e8e8e4"/><path d="M14 7H100V205H14Z" fill="#fff"/><path d="M24 18H90V88H24ZM24 102H90V192H24Z" fill="none" stroke="#c9c9c4" stroke-width="1.6"/><path d="M88 96h8v3h-8z" fill="#191e21"/>
+<path d="M143 87h45v75h-45z" fill="#0003"/><path d="M140 83h45v75h-45z" fill="#8a5a33"/><path d="M140 83h45l-2.9 2.7h-39.2z" fill="#b07a4a"/>
+<image href="daily.png" x="142.9" y="85.7" width="39.2" height="69.6" preserveAspectRatio="none"/>
+<path d="M200 62H252V67H200Z" fill="#8a5a33"/><g fill="#191e21"><path d="M207 67h2v6h-2zM225 67h2v6h-2zM243 67h2v6h-2z"/></g>
+<path d="M226 71C215 74 212 82 211 100L208 152H244L241 100C240 82 237 74 226 71Z" fill="#b21318"/><path d="M226 71C237 74 240 82 241 100L244 152H226Z" fill="#8f0e13"/><g fill="#efde44"><circle cx="223" cy="96" r="1.4"/><circle cx="223" cy="112" r="1.4"/><circle cx="223" cy="128" r="1.4"/></g>
+<path d="M124 172H254V178H124Z" fill="#b07a4a"/><path d="M130 178h5v27h-5zM243 178h5v27h-5z" fill="#8a5a33"/>
+<path d="M150 214v-13h9q2 6 9 7q7 1 7 6zM181 214v-13h9q2 6 9 7q7 1 7 6z" fill="#efde44"/>
+</svg></div></header>
+<main><section class="in"><h2>Two editions so far</h2><p>Both pages use only the six panel colours and the full 1440 × 2560 pixels. Open one to see it at full size.</p>
+<div class="two">
+<figure><a href="daily.png"><img src="daily.png" width="1440" height="2560" alt="Daily edition: Sun Pays for the Dishwasher, with weather, appointments, vacuum results, shopping list and an obituary for a sensor battery"></a><figcaption><h3>Daily edition</h3>What happened yesterday, what matters today, and which window was still open at six.</figcaption></figure>
+<figure><a href="sunday.png"><img src="sunday.png" width="1440" height="2560" alt="Sunday edition: Sun Makes Two Thirds of What the House Eats, with an energy chart, weekly figures, letters from appliances and a comic"></a><figcaption><h3>Sunday edition</h3>The week in numbers, letters from the appliances, and a comic about the robot vacuum.</figcaption></figure>
+</div></section>
+<section class="how"><div class="in"><h2>One page, once a day</h2><ol>
+<li><h3>The house reports</h3>Home Assistant gathers energy, weather, calendar, shopping list and device events.</li>
+<li><h3>A small app sets the page</h3>It writes the articles, renders the layout and reduces it to black, white, red, yellow, blue and green.</li>
+<li><h3>The panel prints it</h3>An ESP32 fetches the image over the local network and refreshes the panel once. The page then stays without power, and no cloud is needed.</li></ol></div></section></main>
+<footer class="in"><p>Planned as an open-source project by <a href="https://github.com/3DJupp">3DJupp</a>, who also makes <a href="https://github.com/3DJupp/3310-eink">3310-eink</a> and <a href="https://github.com/3DJupp/ha-wrapped">HA Wrapped</a>. Not affiliated with Home Assistant.</p></footer>
+</body></html>
